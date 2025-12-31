@@ -1,0 +1,341 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "team": "Our team",
+    "services": "Services",
+    "contact": "Contact",
+    "language": "عربي"
+  },
+  "hero": {
+    "title": "Welcome to Mekhotek",
+    "subtitle": "Your Technical Partner for Innovative Digital Solutions",
+    "description": "We specialize in developing sales systems, mobile & web applications, e-commerce stores, and landing pages that achieve your business goals",
+    "cta": "Start Your Project Now",
+    "ctaSecondary": "Explore Our Services"
+  },
+  "services": {
+    "title": "Our Premium Services",
+    "subtitle": "We provide comprehensive technical solutions tailored to your business needs",
+    "salesSystems": {
+      "title": "Sales Systems",
+      "description": "Advanced sales management systems to help you track customers and increase profits",
+      "features": [
+        "Comprehensive customer and sales management",
+        "Detailed reports and smart analytics",
+        "Integration with electronic payment systems",
+        "User-friendly interfaces"
+      ]
+    },
+    "mobileWeb": {
+      "title": "Mobile & Web Apps",
+      "description": "Modern mobile and web application development using cutting-edge technologies",
+      "features": [
+        "iOS and Android app development",
+        "Interactive web applications",
+        "Responsive design for all devices",
+        "Fast and secure performance"
+      ]
+    },
+    "ecommerce": {
+      "title": "E-commerce Stores",
+      "description": "Professional e-commerce stores that boost your digital sales",
+      "features": [
+        "Professional store design",
+        "Secure multi-payment system",
+        "Inventory and order management",
+        "Search engine optimization (SEO)"
+      ]
+    },
+    "landing": {
+      "title": "Landing Pages",
+      "description": "Optimized landing pages designed to increase conversions and sales",
+      "features": [
+        "Attractive conversion-optimized design",
+        "Lightning-fast loading speed",
+        "Search engine optimization",
+        "Detailed visitor analytics"
+      ]
+    },
+    "aiChatbot": {
+      "title": "AI Chatbot Solutions",
+      "description": "Intelligent AI-powered chatbots for customer service and sales automation",
+      "features": [
+        "Advanced AI for natural language understanding",
+        "Multi-language support (Arabic & English)",
+        "CRM system integration",
+        "Smart analytics for customer behavior"
+      ]
+    }
+  },
+  "about": {
+    "title": "About Us",
+    "subtitle": "A team of professional developers",
+    "description": "Mekhotek is a company specialized in developing innovative technical solutions. We help businesses and individuals achieve their digital goals through modern and reliable technical solutions.",
+    "mission": "Our Mission",
+    "missionText": "We strive to provide innovative technical solutions that help our clients grow and succeed in the digital world",
+    "vision": "Our Vision",
+    "visionText": "To be the preferred technical partner for companies in the region"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "We're here to help you achieve your technical goals",
+    "form": {
+      "name": "Full Name",
+      "email": "Email Address",
+      "phone": "Phone Number",
+      "service": "Required Service",
+      "message": "Your Message",
+      "send": "Send Message",
+      "selectService": "Select Service"
+    },
+    "info": {
+      "address": "Giza, Egypt",
+      "email": "mekhotek@gmail.com",
+      "email1": "ahmedkhaledkhalef.job@gmail.com",
+      "phone": "+201060186098",
+      "phone1": "+201112985769"
+    },
+    "whatsapp": "Chat with us on WhatsApp"
+  },
+  "footer": {
+    "company": "Mekhotek",
+    "description": "Your technical partner for innovative digital solutions",
+    "quickLinks": "Quick Links",
+    "services": "Our Services",
+    "contact": "Contact Information",
+    "rights": "All rights reserved",
+    "social": "Follow Us"
+  },
+  "notFound": {
+    "title": "Page Not Found",
+    "description": "Sorry, the page you're looking for is not available",
+    "backHome": "Back to Home"
+  },
+  "seo": {
+    "home": {
+      "title": "Mekhotek - Innovative Technical Solutions Development",
+      "description": "Mekhotek specializes in developing sales systems, mobile & web apps, e-commerce stores and landing pages in Saudi Arabia"
+    },
+    "about": {
+      "title": "About Us - Mekhotek Technical Solutions",
+      "description": "Meet Mekhotek's professional team in developing innovative technical solutions and our expertise in helping companies grow digitally"
+    },
+    "services": {
+      "title": "Our Services - Mekhotek Technical Solutions",
+      "description": "Discover Mekhotek's premium services: sales systems, mobile & web apps, e-commerce stores, and landing pages"
+    },
+    "aiChatbot": {
+      "title": "AI Chatbot Solutions - Mekhotek",
+      "description": "Discover Mekhotek's advanced AI chatbot solutions to enhance customer service and boost sales"
+    },
+    "contact": {
+      "title": "Contact Us - Mekhotek",
+      "description": "Contact Mekhotek team to discuss your technical project and how we can help you achieve your digital goals"
+    },
+    "team": {
+      "title": "Our Team - Mekhotek",
+      "description": "Meet Mekhotek's professional team of experienced developers and designers in developing innovative technical solutions"
+    },
+    "teammekho": {
+      "title": "Our Outstanding Team",
+      "subtitle": "A group of professional developers and designers who work passionately to achieve your technical vision",
+      "members": {
+        "member1": {
+          "name": "Elmokhtar Ahmed",
+          "position": "Senior Web Developer",
+          "bio": "Expert in developing modern web applications using React and Django with over 2 years of experience",
+          "skills": ["React", "Django", "TypeScript", "PostgreSQL", "Python"]
+        },
+        "member2": {
+          "name": " Moaz Wahed",
+          "position": "Data Engineer",
+          "bio": "Data Engineer specializing in building smart, automated, and AI-powered analytics solutions.",
+          "skills": ["Databases", "Microsoft Power BI", "IBM Watson"]
+        },
+        "member3": {
+          "name": "Ahmed Khaled",
+          "position": "Frontend Developer",
+          "bio": "Expert in developing  web applications using React  and Angular with over 3 years of experience",
+          "skills": ["React ", "Angular", "Next.js", "TypeScript", "Tailwind"]
+        }
+      },
+      "joinus": {
+        "title": "Join Our Team",
+        "description": "We are always looking for outstanding talents to join our growing team of professional developers and designers",
+        "cta": "Contact Us",
+        "emailSubject": "Request to Join Mekhotek Team"
+      }
+    },
+    "values": {
+      "innovation": {
+        "title": "Innovation & Creativity",
+        "description": "We always strive to apply the latest technologies and innovative solutions in our projects"
+      },
+      "teamwork": {
+        "title": "Teamwork",
+        "description": "We believe in the power of teamwork and collaboration to achieve the best results"
+      },
+      "quality": {
+        "title": "High Quality",
+        "description": "We commit to the highest quality standards in every project we work on"
+      },
+      "commitment": {
+        "title": "Commitment & Responsibility",
+        "description": "We stick to our deadlines and take full responsibility towards our clients"
+      }
+    }
+  },
+  "whyUs": {
+    "title": "Why Choose Mekhotek?",
+    "subtitle": "We provide exceptional technical solutions that help you achieve your goals efficiently and with high quality",
+    "advantages": {
+      "security": {
+        "title": "Security & Protection",
+        "description": "We apply the highest security standards to protect your sensitive data and information"
+      },
+      "speed": {
+        "title": "Speed & Performance",
+        "description": "Fast and performance-optimized solutions that ensure an excellent user experience"
+      },
+      "experience": {
+        "title": "Experience & Professionalism",
+        "description": "A team of experienced developers with extensive knowledge in the latest technologies"
+      },
+      "quality": {
+        "title": "High Quality",
+        "description": "We commit to the highest quality standards in every project we work on"
+      },
+      "innovation": {
+        "title": "Creativity & Innovation",
+        "description": "We use the latest technologies and innovative methods in our solutions"
+      },
+      "support": {
+        "title": "Continuous Support",
+        "description": "Ongoing technical support and continuous follow-up to ensure your project's success"
+      }
+    }
+  },
+  "howWeWork": {
+    "title": "How We Work",
+    "subtitle": "Our proven process to ensure your project's success from start to finish",
+    "steps": {
+      "analysis": {
+        "title": "Analysis & Planning",
+        "description": "We carefully analyze your needs and create a comprehensive project plan"
+      },
+      "design": {
+        "title": "Design & Prototyping",
+        "description": "We design attractive interfaces and exceptional user experiences"
+      },
+      "development": {
+        "title": "Development & Programming",
+        "description": "We develop the solution using the latest technologies and practices"
+      },
+      "launch": {
+        "title": "Launch & Support",
+        "description": "We launch the project and provide ongoing support and maintenance"
+      }
+    }
+  },
+  "techStack": {
+    "title": "Technologies We Use",
+    "subtitle": "We work with the latest technologies and tools to ensure modern and reliable solutions",
+    "categories": {
+      "frontend": "Frontend Development",
+      "backend": "Backend Development",
+      "mobile": "Mobile Applications",
+      "database": "Databases",
+      "cloud": "Cloud Computing",
+      "tools": "Tools & Software"
+    }
+  },
+  "testimonials": {
+    "title": "Client Testimonials",
+    "subtitle": "What our clients say about their experience with us and the quality of our services",
+    "viewProjects": "View Project",
+    "items": {
+      "testimonial1": {
+        "text": "Mekhotek team provided us with exceptional technical solutions that helped us develop our business significantly. Quality and professionalism were evident in every detail.",
+        "name": "eng/sayd",
+        "position": "General Manager, Stuckhubs  Company"
+      },
+      "testimonial2": {
+        "text": "The web app they developed for us was a huge success and increased our customer engagement. I recommend working with Mekhotek for any technical project.",
+        "name": "Sherif Said Elahl",
+        "position": "Founder, Modern Stackhubs "
+      },
+      "testimonial3": {
+        "text": "The website they created for our company is very professional and easy to use. Technical support is excellent and response is quick.",
+        "name": "Khalid Al-Saad",
+        "position": "Marketing Manager, Advanced Solutions Company"
+      }
+    }
+  },
+  "portfolio": {
+    "title": "Our Previous Work",
+    "subtitle": "A collection of projects we have successfully implemented for our clients in various sectors",
+    "projects": {
+      "project1": {
+        "title": "StackHub Store",
+        "description": "StoreHub is a comprehensive e-commerce platform for selling network products and services, designed for both individuals and businesses.It allows users to browse and purchase hardware, request technical services, and manage their accounts through a smart registration system that supports individual users, company accounts, and a Sales by Commission program."
+      },
+      "project2": {
+        "title": "Food Delivery App",
+        "description": "Mobile app for food ordering and delivery with order tracking system"
+      },
+      "project3": {
+        "title": "StackHub Website",
+        "description": "A professional enterprise-grade web portal developed for StackHubs, highlighting the Network and InfoSec service hubs. Built with React and TypeScript, featuring multi-language support (EN/AR), RTL layout, smooth animations, and a responsive dark/light UI. Designed to reflect a modern corporate identity and seamless bilingual experience."
+      },
+      "project4": {
+        "title": "Marketing Landing Page",
+        "description": "Conversion-optimized landing page for digital marketing campaign"
+      },
+      "project5": {
+        "title": "Project Management System",
+        "description": "Comprehensive platform for managing projects, teams, and tasks"
+      },
+      "project6": {
+        "title": "Smart Chatbot",
+        "description": "AI-powered intelligent chatbot for customer service"
+      }
+    }
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "subtitle": "Answers to the most common questions about our services and how we work",
+    "items": {
+      "faq1": {
+        "question": "How long does project development take?",
+        "answer": "Development time varies depending on the size and complexity of the project. Simple projects take 2-4 weeks, while complex projects may take 2-6 months. We provide a detailed timeline after studying the project requirements."
+      },
+      "faq2": {
+        "question": "Do you provide technical support after delivery?",
+        "answer": "Yes, we provide comprehensive technical support for 3 months free after delivery, and the support period can be extended as needed. We also provide ongoing maintenance and update services."
+      },
+      "faq3": {
+        "question": "What is the cost of developing a website?",
+        "answer": "Cost varies depending on the type of website and its requirements. Informational websites start from 2000 SAR, e-commerce stores from 5000 SAR, and complex applications according to requirements. We provide detailed quotes after studying the project."
+      },
+      "faq4": {
+        "question": "Can you develop mobile applications?",
+        "answer": "Yes, we develop mobile applications for iOS and Android systems using the latest technologies like React Native and Flutter. We also provide app store publishing services."
+      },
+      "faq5": {
+        "question": "Do you provide digital marketing services?",
+        "answer": "We focus on technical development, but we can optimize your websites for search engines (SEO) and develop conversion-optimized landing pages. We can also collaborate with digital marketing partners."
+      },
+      "faq6": {
+        "question": "How can I start a project with you?",
+        "answer": "You can contact us through the contact form or WhatsApp to discuss the project idea. We will study the requirements and provide a detailed quote and implementation timeline."
+      }
+    }
+  },
+  "cookies": {
+    "title": "Cookie Usage",
+    "description": "We use cookies to improve your experience and analyze site usage. Do you agree to their use?",
+    "accept": "Accept",
+    "decline": "Decline"
+  }
+}

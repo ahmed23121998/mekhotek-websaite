@@ -1,0 +1,24 @@
+# Mekhotek - Technical Solutions
+# https://mekhotek.store
+
+User-agent: *
+Allow: /
+
+# Allow all language versions
+Allow: /ar/
+Allow: /en/
+
+# Disallow admin or sensitive paths if any exist in future
+# Disallow: /admin/
+# Disallow: /api/
+
+# Sitemap location
+Sitemap: https://mekhotek.store/sitemap.xml
+
+# Crawl delay (optional, remove if not needed)
+# Crawl-delay: 1
+
+# SEO optimization notes:
+# - Update the sitemap URL when deploying
+# - Add specific Disallow rules for any private sections
+# - Consider adding separate robots.txt for different environments
